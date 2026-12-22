@@ -28,11 +28,11 @@
     "chat-messages": {
       "enabled": true,
       "repeat": true,
-      "repeat-delay": 500,
+      "repeat-delay": 250,
       "messages": [
-        "I'm a regular player",
-        "Subscribe to Perzaan Gaming!",
-        "I like to play Minecraft!"
+        "البطة الهاكر كان هنا",
+        "ديرو متابعة ل MSC21",
+        "ضحكتني ولكن لقلاوي لي تفاعلت معاك"
       ]
     },
     "chat-log": true,
