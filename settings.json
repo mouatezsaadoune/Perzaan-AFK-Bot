@@ -28,7 +28,7 @@
     "chat-messages": {
       "enabled": true,
       "repeat": true,
-      "repeat-delay": 250,
+      "repeat-delay": 120,
       "messages": [
         "البطة الهاكر كان هنا",
         "ديرو متابعة ل MSC21",
