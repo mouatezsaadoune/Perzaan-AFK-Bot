@@ -7,7 +7,7 @@
   },
   "server": {
     "ip": "mscollomc.mcsh.gg",
-    "port": 10518,
+    "port": 25565,
     "version": "1.21.1"
   },
   "position": {
